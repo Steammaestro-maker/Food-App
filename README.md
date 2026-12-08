@@ -2,6 +2,10 @@
 
 Учебный сайт с рецептами со всего мира. Данные загружаются из открытого API **TheMealDB**, интерфейс на русском языке.
 
+https://docs.google.com/presentation/d/1uPWozRF6ClOJQ8W052IT4LUo4JpffR9JXBjHMxHW3Yg/edit?usp=sharing
+
+https://www.figma.com/design/pXO6VXrZOmr8TTdUgmZDbs/%D0%92%D0%BA%D1%83%D1%81%D0%BD%D0%BE.-Recipe-App?node-id=0-1&t=8Ib8BndZ31zkXSL1-1
+
 ## Возможности
 
 - **Главная**: поиск, кнопка «Случайный рецепт», категории, кухни мира, популярные блюда
